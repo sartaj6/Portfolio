@@ -1,0 +1,77 @@
+
+#navbar{
+    height: 50px;
+    width: 455px;
+    background-color: rgb(26, 25, 25);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 30px;
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: solid 0.5px rgba(95, 210, 233, 0.996);
+    z-index: 100;
+}
+
+#navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-family:'inter', sans-serif;
+    /* border-radius: 20px; */
+    /* transition: background-color 0.3s ease; */
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+#navbar a:hover{
+    text-shadow: 0 0 7px rgba(95, 210, 233, 0.996);
+    transition: all 0.3s ease-in,all 0.5s ease-out;
+    color: rgb(169, 250, 250);
+    transform: scale(1.03);
+}
+
+#info{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 240px;
+    font-weight: 1000;
+    font-size: 42px;
+}
+#info2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    font-weight: 1000;
+}
+#info3{
+    font-family: 'inter', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 0;
+    font-weight: 1000;
+}
+.highlight {
+  font-family: 'inter', serif;
+  font-style: italic;
+  font-weight: 500;
+  color: rgb(198, 183, 183);
+}
+
+.passion{
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgb(255, 255, 255), -1px -1px 2px rgb(255, 255, 255);
+}
+

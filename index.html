@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="contact.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            overflow: auto;
+            font-family: 'Inter', sans-serif;
+            color: white;
+            background-color: #181515;
+        }
+
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #181515;
+            z-index: -1;
+        }
+
+        .content {
+            position: relative;
+            text-align: center;
+            top: 40%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <script>
+        particlesJS("particles-js", {
+            particles: {
+                number: { value: 80 },
+                color: { value: "#00ffff" },
+                shape: { type: "circle" },
+                opacity: { value: 0.5 },
+                size: { value: 3 },
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: "#00ffff",
+                    opacity: 0.4,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 3
+                }
+            },
+            interactivity: {
+                events: {
+                    onhover: { enable: false },
+                    onclick: { enable: false }
+                }
+            }
+        });
+    </script>
+    <!-- paticles Background Close -->
+    <div id="home">
+        <div id="navbar">
+
+            <a href="#home">Home</a>
+            <a href="#aboutPage">About</a>
+            <a href="#projectspage">Projects</a>
+            <a href="#contactpage">Contact</a>
+
+        </div>
+
+        <div class="info">
+            <p id="info">
+                Passionate web developer with a strong interest in creating <br> dynamic and user-friendly websites.
+            </p>
+            <p id="info2">
+                Hello , I'm <span class="highlight">Sarthak Darekar</span>
+            </p>
+            <div id="info3">
+                <p class="passion">Codder</p>
+            </div>
+        </div>
+
+    </div>
+    <div id="aboutPage">
+        <h1 class="about">About Me</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <p id="education">Education</p>
+                    <p id="eduinfo2">
+                        I have completed my 12th from bharatiya vidya <br>bhavan's ,Andheri with a percentage of 50.00%
+                        in the year 2024.
+                    </p>
+                    <p id="eduinfo">
+                        i am currently pursuing my bsc in computer science engineering from Laxmibai Golwala Ghatkoper.
+                        <br>
+                    </p>
+                </div>
+                <div class="col">
+                    <p id="experience">Experience</p>
+                    <p id="exp">
+                        I don't have any experience but i have done some projects which are mentioned in the <br>
+                        project
+                        section.</p>
+                    <p id="exp2">
+                        Thats bacause i am a student and i am still learning and improving my skills
+                    </p>
+
+                </div>
+                <div class="col">
+                    <p id="skill">Skills</p>
+                    <p id="skillinfo">
+                        I have a good command of HTML, CSS, and JavaScript as well as MySQL Database management.
+                    </p>
+                    <p id="skillinfo2">
+                        I am currently learning the Python programming language, which is my main focus right now.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="projectspage">
+        <h1 class="projects">Projects</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+
+                </div>
+                <div class="col">
+
+                </div>
+                <div class="col">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="contactpage">
+        <h1 class="contact">Contacts</h1>
+
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Message" required></textarea>
+            <button id="contact-submit" type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+    <script>
+        (function () {
+            emailjs.init("kGeGcshH-4vd-wNUE");
+        })();
+
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            emailjs.sendForm("service_zhttwyn", "template_2lm6km9", this)
+                .then(function () {
+                    alert("Message sent successfully!");
+                }, function (error) {
+                    alert("Failed to send: " + error.text);
+                });
+        });
+    </script>
+
+</body>
+
+</html>

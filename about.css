@@ -1,0 +1,61 @@
+
+#aboutPage{
+    margin-top: 900px;
+}
+
+.about{
+    text-align: center;
+    font-family: 'Poppins', serif;
+    font-size: 40px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 140px;
+}
+
+.row{
+    display: flex;
+    gap: 210px;
+    justify-content: center;
+}
+
+.col{
+    height: 310px;
+    width: 460px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 30px;
+    border: solid 2px rgba(95, 210, 233, 0.996);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
+
+.col:hover{
+    transform: scale(1.02);
+    box-shadow: 0 0px 20px rgba(245, 251, 128, 0.349);
+}
+
+.col #education,#experience,#skill{
+    color: #e5e7eb;
+    font-size: 25px;
+    font-family: 'Poppins', serif;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+#eduinfo,#exp,#skillinfo{
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    font-family: 'Poppins', serif;
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+#eduinfo2,#exp2,#skillinfo2{
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    font-family: 'Poppins', serif;
+    text-align: center;
+}
